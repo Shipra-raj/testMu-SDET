@@ -1,0 +1,12 @@
+[
+  {
+    "email": "not_registered_user_1@example.com",
+    "password": "WrongPass!123",
+    "expectedSnippet": "incorrect"
+  },
+  {
+    "email": "not_registered_user_2@example.com",
+    "password": "WrongPass!456",
+    "expectedSnippet": "incorrect"
+  }
+]
